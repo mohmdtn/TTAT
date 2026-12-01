@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "condition": "gaussian_noise_s5",
+  "ms_per_image": {
+    "forward_p8": 2.9294986743479967,
+    "forward_p16": 0.6971092661842704,
+    "forward_p32": 0.240056193433702,
+    "forward_3_branches": 3.950096433982253,
+    "tent_step": 2.1976871648803353
+  },
+  "ratio_to_fixed": {
+    "forward_p8": 4.202352222891881,
+    "forward_p16": 1.0,
+    "forward_p32": 0.34435949294962714,
+    "forward_3_branches": 5.666394962160931,
+    "tent_step": 3.1525720163062783
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "tau": 0.25,
+  "ema_momentum": 0.99,
+  "ttat_batch_val_acc": 53.338334461053215,
+  "default_ttat_batch_val_acc": 52.7316669623057,
+  "val_corruptions": [
+    "speckle_noise",
+    "spatter",
+    "saturate"
+  ],
+  "val_severities": [
+    3,
+    5
+  ],
+  "ref_fixed_p16": 50.311667223771416,
+  "ref_uniform_ensemble": 52.41499890883764,
+  "tent_lr": 0.003,
+  "tent_val_acc": 52.271666626135506
+}

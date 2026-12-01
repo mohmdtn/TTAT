@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "TTAT: Test-Time Adaptive Tokenization"
+type: software
+authors:
+  - family-names: "Taghinasab"
+    given-names: "Mohammad Sadegh"
+license: MIT
